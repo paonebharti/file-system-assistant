@@ -1,0 +1,40 @@
+Chirag Goel - Professional Summary
+
+Contact Information:
+- LinkedIn: linkedin.com/in/engineerchirag
+- YouTube: youtube.com/engineerchirag
+- Location: Greater Bengaluru Area
+
+Professional Summary:
+Chirag Goel is an accomplished Engineering Manager at Google with prior leadership roles at Microsoft and Flipkart, alongside being a mentor, educator, and content creator on YouTube and Medium. He is passionate about sharing knowledge and helping others in the field of Software Engineering.
+
+Top Skills:
+- System Design
+- JavaScript
+- Web Development
+- Mentoring
+
+Professional Experience:
+1. Google - Software Engineering Manager (April 2026 - Present)
+2. Microsoft - Principal Software Engineering Manager (March 2025 - April 2026)
+   - Led a team delivering complex platforms, owned AI/ML-driven projects, and scaled global operations.
+3. Microsoft - Senior Software Engineering Manager (April 2024 - March 2025)
+   - Focused on global product localization and AI integration.
+4. Microsoft - Senior Software Engineer (Various Roles) (March 2023 - April 2024)
+   - Implemented significant architectural changes and engineered productivity tools.
+5. Flipkart - UI Engineer (Various Roles) (September 2020 - July 2021)
+   - Contributed to brand and ad tech products, leading server-driven UI and CI/CD pipelines.
+6. MoEngage Inc. - Frontend Lead (April 2018 - March 2019)
+   - Pioneered micro-service architecture and optimized application performance.
+7. AxisRooms Travel Distribution Solutions - Senior Software Engineer (April 2017 - September 2017)
+   - Developed booking systems and conducted extensive code reviews.
+8. Vigyaa Softechnologies - Co-founder & CEO/Tech Lead (January 2014 - December 2015)
+   - Founded and led educational tech startups.
+9. Various Freelance Roles (August 2011 - April 2014)
+   - Developed client projects and maintained UIs using various frameworks.
+
+Education:
+- Bachelor's degree in Computer Science from Gurukula Kangri Vishwavidyalaya
+- 12th CBSE Board in Computer Science from Oxford Model Senior Secondary School
+
+Chirag has received numerous awards for his contributions to the tech industry, including the Super Techie Award and Instant Karma Award. He emphasizes continual learning and teaching, making significant impacts in software development and team leadership.

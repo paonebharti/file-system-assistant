@@ -1,0 +1,6 @@
+Jane Smith
+Data Scientist
+
+Skills: Python, Machine Learning, TensorFlow, SQL
+Experience: 2 years at DataLabs building ML pipelines
+Education: M.S. Data Science

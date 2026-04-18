@@ -1,0 +1,60 @@
+**Chirag Goel - Resume Summary**
+
+**Contact Information:**
+- Greater Bengaluru Area
+- LinkedIn: [engineerchirag](www.linkedin.com/in/engineerchirag)
+- YouTube: [Engineer Chirag](www.youtube.com/engineerchirag)
+
+**Professional Summary:**
+Chirag Goel is a seasoned Engineering Manager at Google with previous roles at Microsoft and Flipkart, among others. Apart from his professional commitments, he has a passion for teaching, mentoring, and creating content focused on system design, AI, web development, and interview preparation to aid in career and professional growth in software engineering.
+
+**Skills:**
+- System Design
+- JavaScript
+- Web Development
+
+**Languages:**
+- English (Native or Bilingual)
+- Hindi (Native or Bilingual)
+
+**Certifications:**
+- Real-time web applications with MeteorJS
+- MongoDB Essentials
+- Flipkart Certified Kubernetes Developer
+- MongooseJS Essentials
+
+**Experience:**
+1. **Google (Current):** Software Engineering Manager (April 2026 - Present)
+   - Location: Bengaluru
+   - Leading a team in delivering complex platforms with high performance and quality.
+
+2. **Microsoft:**
+   - Principal Software Engineering Manager (March 2025 - April 2026)
+     - Led the Creative Intelligence charter across Microsoft Ads and scaled a unified Ads Reporting Platform.
+   - Senior Software Engineer (March 2023 - April 2025)
+     - Led innovation in AI-powered translation and automation within Microsoft Ads.
+
+3. **Flipkart**
+   - UI Engineer III & II (March 2019 - July 2021)
+     - Focused on server-driven UI and micro frontend architecture.
+
+4. **MoEngage Inc.:** Frontend Lead (April 2018 - March 2019)
+   - Worked with React, Angular, NodeJS, and contributed to micro-service architecture.
+
+5. **AxisRooms:** Senior Software Engineer (April 2017 - September 2017)
+   - Developed application frameworks and E2E test cases using MeanJs.
+
+6. **Entrepreneurial Experience:**
+   - Co-founder of OneFolio and KnowAptitude, developing platforms for education and aptitude learning.
+
+**Awards & Honors:**
+- Super Techie Award 2018
+- 3rd Winner of Hackathon 2018
+- Instant Karma Award 2019
+
+**Education:**
+- Bachelor's degree in Computer Science from Gurukula Kangri Vishwavidyalaya
+- 12th CBSE Board in Computer Science from Oxford Model Senior Secondary School
+
+**Public Engagements:**
+Chirag is actively involved in mentoring, speaking at workshops, and sharing his expertise through YouTube and Medium blog posts. He advocates for knowledge sharing to empower the software engineering community.

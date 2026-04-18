@@ -1,0 +1,6 @@
+John Doe
+Software Engineer
+
+Skills: Python, Django, PostgreSQL, Docker
+Experience: 3 years backend development at TechCorp
+Education: B.Tech Computer Science

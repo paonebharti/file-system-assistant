@@ -1,0 +1,68 @@
+### Resume Summary for Chirag Goel
+
+#### Contact Information
+- LinkedIn: [engineerchirag](www.linkedin.com/in/engineerchirag)
+- YouTube: [engineerchirag](www.youtube.com/engineerchirag)
+- Location: Greater Bengaluru Area
+
+#### Professional Summary
+Chirag Goel is an experienced engineering manager currently working at Google, with previous roles at Microsoft and Flipkart. He is passionate about system design, web development, and teaching. Chirag actively shares his knowledge through YouTube and Medium, focusing on career growth in software engineering.
+
+#### Skills
+- System Design
+- JavaScript
+- Web Development
+
+#### Languages
+- English (Native or Bilingual)
+- Hindi (Native or Bilingual)
+
+#### Certifications
+- Build your first real-time web application with MeteorJS
+- MongoDB Essentials
+- Flipkart Certified Kubernetes Developer
+- MongooseJS Essentials
+  
+#### Honors & Awards
+- Super Techie Award 2018 - MoEngage India Pvt Ltd
+- 3rd Winner of Hackathon 2018 - MoEngage India Pvt Ltd
+- Instant Karma Award 2019 - Flipkart
+- Mission Impossible Award 2020 - Flipkart
+- Kool Of The Gang Award 2020 - Flipkart
+
+#### Employment History
+- **Google**:
+  - Software Engineering Manager (April 2026 - Present)
+
+- **Microsoft**:
+  - Principal Software Engineering Manager, Microsoft Ads (March 2025 - April 2026)
+  - Senior Software Engineering Manager, Microsoft Ads (April 2024 - March 2025)
+  - Senior Software Engineer, Microsoft Power Pages (March 2023 - April 2024)
+  - Senior Software Engineer, Microsoft Ads (January 2024 - April 2024)
+
+- **Flipkart**:
+  - UI Engineer III (September 2020 - July 2021)
+  - UI Engineer II (March 2019 - September 2020)
+
+- **MoEngage Inc.**:
+  - Frontend Lead (April 2018 - March 2019)
+  - Senior Frontend Developer (October 2017 - April 2018)
+
+- **AxisRooms Travel Distribution Solutions Pvt. Ltd.**:
+  - Senior Software Engineer (April 2017 - September 2017)
+
+- **Vigyaa Softechnologies**:
+  - Co-founder & CEO (OneFolio) (January 2015 - December 2015)
+  - Co-founder & Tech Lead (KnowAptitude) (January 2014 - December 2015)
+
+#### Education
+- Bachelor's degree in Computer Science from Gurukula Kangri Vishwavidyalaya
+- 12th CBSE Board in Computer Science from Oxford Model Senior Secondary School
+
+#### Publications
+- International Journal of Engineering & Computer Science
+
+#### Additional Roles
+- Mentor & Speaker at KnowWorkshops
+
+Chirag believes in knowledge sharing and continuously mentors others. He has also been deeply involved in AI and automation projects, fostering global standard practices in engineering.
